@@ -1,0 +1,6 @@
+{
+  "name": "Telangana Property AI",
+  "description": "An AI-powered real estate assistant and listings explorer for Telangana (Hyderabad, Warangal, Khammam, etc.), complete with property valuation, stamp duty calculator, and listing writer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
